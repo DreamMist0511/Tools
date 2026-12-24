@@ -1,0 +1,5 @@
+# 进程代理规则
+
+payload:
+  - PROCESS-NAME,discord.exe
+  - PROCESS-NAME,Discord Helper (Renderer)
